@@ -1,0 +1,55 @@
+# Local editor/workspace state
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Flutter/Dart generated state and outputs
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+build/
+coverage/
+.widget_preview/
+
+# Android/Gradle machine-specific state and generated native output
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+local.properties
+captures/
+
+# Local secrets, signing material, and development environment files
+.env
+.env.*
+!.env.example
+!.env.template
+*.local
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+
+# Logs, crash reports, and packaged build artifacts
+*.log
+*.hprof
+*.dmp
+*.apk
+*.aab
+*.apks
+*.symbols
+app.*.map.json
+
+# Keep app/pubspec.lock, app/.metadata, Android source/configuration,
+# and the Gradle wrapper scripts/JAR/properties in version control.
